@@ -18,3 +18,6 @@ Thumbs.db
 # IDE
 .idea/
 .vscode/
+
+# WorkBuddy 工作区数据
+.workbuddy/
